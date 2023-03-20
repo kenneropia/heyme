@@ -16,4 +16,4 @@ const nextConfig = {
   },
 }
 
-export default withHighlightConfig(nextConfig)
+export default withHighlightConfig(nextConfig);
